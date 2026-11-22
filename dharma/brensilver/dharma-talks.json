@@ -1,5 +1,107 @@
 [
   {
+    "id": "audiodharma:26726",
+    "source": "AudioDharma",
+    "source_id": "26726",
+    "title": "Into the Silence",
+    "speaker": "Matthew Brensilver",
+    "published_at": "2026-11-21T12:00:00+00:00",
+    "link": "https://www.audiodharma.org/talks/26726",
+    "audio_url": "https://audiodharma.us-east-1.linodeobjects.com/talks/26726/20261121-matthew_brensilver-irc-saturday_dharma_talk.mp3",
+    "audio_type": "audio/mpeg",
+    "audio_length": null,
+    "duration": "47:33",
+    "description": "AudioDharma talk by Matthew Brensilver.",
+    "image_url": "https://jeffharr.is/dharma/brensilver/artwork/matthew-brensilver-podcast-cover.jpg",
+    "canonical_url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26726/",
+    "podcast_description": "What happens when the mind stops treating noise, thought, and self-story as enemies? The talk moves from the social awkwardness of misread timing into a meditation on silence as something we can sometimes hear, sometimes become, and not force by will. Along the way, it connects practice to greed, hatred, and delusion, to the bodily sense of contraction and spaciousness, and finally to finitude: the horizon of one life, and the larger lineage we are part of.",
+    "short_summary": "A quiet exploration of silence, spaciousness, and how practice loosens contraction without turning against life.",
+    "episode_image_url": "https://jeffharr.is/dharma/brensilver/artwork/audiodharma-26726.jpg",
+    "chapters_url": "https://jeffharr.is/dharma/brensilver/chapters/audiodharma-26726.json",
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Opening with timing",
+        "description": "A conversation-timing study becomes a humorous entry point into the problem of misreading what others want and how easily coordination fails.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26726/?t=0",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 178.12,
+        "title": "Noise and the fire",
+        "description": "The talk turns to noise as craving, aversion, and delusion, drawing on the Fire Sermon to frame ordinary life as burning and agitated.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26726/?t=178",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 447.04,
+        "title": "Hearing silence",
+        "description": "A retreat memory shows silence arriving after chanting and carrying into a New Year's night under the stars, where stillness feels expansive and immediate.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26726/?t=447",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 692.8,
+        "title": "Contraction and space",
+        "description": "Silence is contrasted with claustrophobia: suffering pulls inward, freedom expands outward, and practice keeps vastness from disappearing.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26726/?t=693",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 844.0,
+        "title": "Let sound pass through",
+        "description": "The instruction shifts from resisting noise to not bothering the sound, allowing it to move through awareness instead of hardening into conflict.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26726/?t=844",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 1156.64,
+        "title": "Samadhi and salience",
+        "description": "Samadhi is described as non-ambivalence and attentional fullness, while practice makes the world a little less salient and less startling.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26726/?t=1157",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 1472.794,
+        "title": "Silence as perception",
+        "description": "Research on silence leads into the idea that silence is not merely inferred but perceived, even as an empty, object-like event in awareness.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26726/?t=1473",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 1799.034,
+        "title": "No preference, no fight",
+        "description": "The talk emphasizes not preferring silence over thought, then reframes pain as something to work with carefully rather than a problem to eliminate.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26726/?t=1799",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 2217.994,
+        "title": "Finitude and refuge",
+        "description": "The closing movement widens into cosmology, lineage, and the horizon beyond one life, ending with refuge in stillness, space, and silence.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26726/?t=2218",
+        "img": null,
+        "toc": true
+      }
+    ],
+    "venue": null,
+    "series": null,
+    "tags": [],
+    "transcript": {
+      "status": "pending",
+      "url": null,
+      "text_path": null
+    }
+  },
+  {
     "id": "audiodharma:26691",
     "source": "AudioDharma",
     "source_id": "26691",

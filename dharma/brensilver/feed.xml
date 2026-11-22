@@ -1,5 +1,35 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0"><channel><title>Matthew Brensilver Dharma Talks</title><link>https://jeffharr.is/dharma/brensilver/</link><description>A merged podcast feed of Matthew Brensilver Dharma talks from AudioDharma and Dharma Seed.</description><language>en</language><lastBuildDate>Thu, 19 Nov 2026 12:00:00 +0000</lastBuildDate><atom:link href="https://jeffharr.is/dharma/brensilver/feed.xml" rel="self" type="application/rss+xml" /><image><url>https://jeffharr.is/dharma/brensilver/artwork/matthew-brensilver-podcast-cover.jpg</url><title>Matthew Brensilver Dharma Talks</title><link>https://jeffharr.is/dharma/brensilver/</link></image><itunes:author>Matthew Brensilver</itunes:author><itunes:summary>A merged podcast feed of Matthew Brensilver Dharma talks from AudioDharma and Dharma Seed.</itunes:summary><itunes:explicit>no</itunes:explicit><itunes:image href="https://jeffharr.is/dharma/brensilver/artwork/matthew-brensilver-podcast-cover.jpg" /><itunes:category text="Religion &amp; Spirituality"><itunes:category text="Buddhism" /></itunes:category><item><title>Stillness</title><link>https://jeffharr.is/dharma/brensilver/talks/audiodharma-26691/</link><pubDate>Thu, 19 Nov 2026 12:00:00 +0000</pubDate><guid isPermaLink="false">audiodharma:26691</guid><description>What if stillness is not a blank state, but the end of all the striving that keeps the mind in motion? The talk moves from dukkha and the limits of thinking, through craving, clinging, and the pressure to become, toward a quieter view in which surrender, grace, and receptivity matter as much as effort. Along the way, it asks what it would mean to stop not by force, but by letting the demand for movement fall away.
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0"><channel><title>Matthew Brensilver Dharma Talks</title><link>https://jeffharr.is/dharma/brensilver/</link><description>A merged podcast feed of Matthew Brensilver Dharma talks from AudioDharma and Dharma Seed.</description><language>en</language><lastBuildDate>Sat, 21 Nov 2026 12:00:00 +0000</lastBuildDate><atom:link href="https://jeffharr.is/dharma/brensilver/feed.xml" rel="self" type="application/rss+xml" /><image><url>https://jeffharr.is/dharma/brensilver/artwork/matthew-brensilver-podcast-cover.jpg</url><title>Matthew Brensilver Dharma Talks</title><link>https://jeffharr.is/dharma/brensilver/</link></image><itunes:author>Matthew Brensilver</itunes:author><itunes:summary>A merged podcast feed of Matthew Brensilver Dharma talks from AudioDharma and Dharma Seed.</itunes:summary><itunes:explicit>no</itunes:explicit><itunes:image href="https://jeffharr.is/dharma/brensilver/artwork/matthew-brensilver-podcast-cover.jpg" /><itunes:category text="Religion &amp; Spirituality"><itunes:category text="Buddhism" /></itunes:category><item><title>Into the Silence</title><link>https://jeffharr.is/dharma/brensilver/talks/audiodharma-26726/</link><pubDate>Sat, 21 Nov 2026 12:00:00 +0000</pubDate><guid isPermaLink="false">audiodharma:26726</guid><description>What happens when the mind stops treating noise, thought, and self-story as enemies? The talk moves from the social awkwardness of misread timing into a meditation on silence as something we can sometimes hear, sometimes become, and not force by will. Along the way, it connects practice to greed, hatred, and delusion, to the bodily sense of contraction and spaciousness, and finally to finitude: the horizon of one life, and the larger lineage we are part of.
+
+Chapters:
+00:00 Opening with timing
+02:58 Noise and the fire
+07:27 Hearing silence
+11:33 Contraction and space
+14:04 Let sound pass through
+19:17 Samadhi and salience
+24:33 Silence as perception
+29:59 No preference, no fight
+36:58 Finitude and refuge
+
+Source: AudioDharma
+
+Original page: https://www.audiodharma.org/talks/26726</description><enclosure url="https://audiodharma.us-east-1.linodeobjects.com/talks/26726/20261121-matthew_brensilver-irc-saturday_dharma_talk.mp3" length="0" type="audio/mpeg" /><itunes:author>Matthew Brensilver</itunes:author><itunes:explicit>no</itunes:explicit><itunes:duration>47:33</itunes:duration><itunes:summary>What happens when the mind stops treating noise, thought, and self-story as enemies? The talk moves from the social awkwardness of misread timing into a meditation on silence as something we can sometimes hear, sometimes become, and not force by will. Along the way, it connects practice to greed, hatred, and delusion, to the bodily sense of contraction and spaciousness, and finally to finitude: the horizon of one life, and the larger lineage we are part of.
+
+Chapters:
+00:00 Opening with timing
+02:58 Noise and the fire
+07:27 Hearing silence
+11:33 Contraction and space
+14:04 Let sound pass through
+19:17 Samadhi and salience
+24:33 Silence as perception
+29:59 No preference, no fight
+36:58 Finitude and refuge
+
+Source: AudioDharma
+
+Original page: https://www.audiodharma.org/talks/26726</itunes:summary><itunes:image href="https://jeffharr.is/dharma/brensilver/artwork/audiodharma-26726.jpg" /><media:thumbnail url="https://jeffharr.is/dharma/brensilver/artwork/audiodharma-26726.jpg" width="1024" height="1024" /><podcast:chapters url="https://jeffharr.is/dharma/brensilver/chapters/audiodharma-26726.json" type="application/json+chapters" /></item><item><title>Stillness</title><link>https://jeffharr.is/dharma/brensilver/talks/audiodharma-26691/</link><pubDate>Thu, 19 Nov 2026 12:00:00 +0000</pubDate><guid isPermaLink="false">audiodharma:26691</guid><description>What if stillness is not a blank state, but the end of all the striving that keeps the mind in motion? The talk moves from dukkha and the limits of thinking, through craving, clinging, and the pressure to become, toward a quieter view in which surrender, grace, and receptivity matter as much as effort. Along the way, it asks what it would mean to stop not by force, but by letting the demand for movement fall away.
 
 Chapters:
 01:58 Meeting dukkha directly
