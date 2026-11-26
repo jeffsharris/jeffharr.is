@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guided Meditation: The Dharma is closer than close - Matthew Brensilver Dharma Talks</title>
+  <link rel="canonical" href="https://jeffharr.is/dharma/brensilver/talks/audiodharma-26749/">
+  <meta name="description" content="Where is the Dharma, and why do we keep looking past what is already here? The talk invites a shift from searching on the horizon to feeling directly into body, breath, pain, longing, love, and the changing texture of experience. It moves quietly from that larger view into a simple mindfulness practice, showing how ordinary sensations can become a homecoming rather than a quest.">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Matthew Brensilver Dharma Talks">
+  <meta property="og:title" content="Guided Meditation: The Dharma is closer than close">
+  <meta property="og:description" content="Where is the Dharma, and why do we keep looking past what is already here? The talk invites a shift from searching on the horizon to feeling directly into body, breath, pain, longing, love, and the changing texture of experience. It moves quietly from that larger view into a simple mindfulness practice, showing how ordinary sensations can become a homecoming rather than a quest.">
+  <meta property="og:url" content="https://jeffharr.is/dharma/brensilver/talks/audiodharma-26749/">
+  <meta property="og:image" content="https://jeffharr.is/dharma/brensilver/artwork/audiodharma-26749.jpg">
+  <meta property="og:image:secure_url" content="https://jeffharr.is/dharma/brensilver/artwork/audiodharma-26749.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="1024">
+  <meta name="twitter:image" content="https://jeffharr.is/dharma/brensilver/artwork/audiodharma-26749.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Guided Meditation: The Dharma is closer than close">
+  <meta name="twitter:description" content="Where is the Dharma, and why do we keep looking past what is already here? The talk invites a shift from searching on the horizon to feeling directly into body, breath, pain, longing, love, and the changing texture of experience. It moves quietly from that larger view into a simple mindfulness practice, showing how ordinary sensations can become a homecoming rather than a quest.">
+  <link rel="apple-touch-icon" sizes="180x180" href="/dharma/brensilver/touch-icons/audiodharma-26749.png">
+  <meta name="apple-mobile-web-app-title" content="Guided Meditation: The Dharma is closer than close">
+  <link rel="stylesheet" href="/dharma/talk-page.css?v=3">
+</head>
+<body>
+  <main>
+    <a class="back" href="../../">Matthew Brensilver Dharma Talks</a>
+    <div class="hero">
+      <div>
+        <h1>Guided Meditation: The Dharma is closer than close</h1>
+        <div class="meta">
+          <span>AudioDharma</span>
+          <span>28:18</span>
+          <span>2026-11-25</span>
+        </div>
+        <p class="description">Where is the Dharma, and why do we keep looking past what is already here? The talk invites a shift from searching on the horizon to feeling directly into body, breath, pain, longing, love, and the changing texture of experience. It moves quietly from that larger view into a simple mindfulness practice, showing how ordinary sensations can become a homecoming rather than a quest.</p>
+      </div>
+      <img class="art" src="/dharma/brensilver/artwork/audiodharma-26749.jpg" alt="">
+    </div>
+    <div class="primary-player">
+      <audio id="audio" controls preload="none" src="https://audiodharma.us-east-1.linodeobjects.com/talks/26749/20261125-matthew_brensilver-imc-guided_meditation_the_dharma_is_closer_than_close.mp3"></audio>
+      <a class="download-link" href="https://audiodharma.us-east-1.linodeobjects.com/talks/26749/20261125-matthew_brensilver-imc-guided_meditation_the_dharma_is_closer_than_close.mp3" download>Download MP3</a>
+    </div>
+    <section>
+      <h2>Chapters</h2>
+      <ol class="chapters">
+        <li><a href="?t=37" data-start="37.0">00:37</a> <strong>Dharma Is Here</strong> - The talk introduces the central theme that Dharma is not somewhere else, but already present in pain, change, longing, love, and awareness itself.</li>
+<li><a href="?t=303" data-start="303.0">05:03</a> <strong>Stop Looking Far Away</strong> - It contrasts the habit of searching on the horizon with the instruction to settle into the immediacy of this moment.</li>
+<li><a href="?t=363" data-start="363.0">06:03</a> <strong>Breath and Body</strong> - The practice turns to basic mindfulness of breathing and bodily sensation, including restfulness, restlessness, alertness, and dullness.</li>
+<li><a href="?t=620" data-start="620.0">10:20</a> <strong>The Inner Gaze Returns</strong> - Attention shifts from the room and outer objects back to breath and body, with the image of a concerned child searching for what is already close.</li>
+<li><a href="?t=1262" data-start="1261.713">21:02</a> <strong>Fullness of Experience</strong> - The close of the talk points to a simplicity beyond preference and self-image, resting in the deep fullness of experience.</li>
+      </ol>
+    </section>
+    <section>
+      <h2>Source</h2>
+      <p><a href="https://www.audiodharma.org/talks/26749">Original talk page</a></p>
+    </section>
+  </main>
+  <script>
+    const audio = document.getElementById('audio');
+    function seekFromLocation() {
+      if (!audio) return;
+      const value = new URLSearchParams(location.search).get('t');
+      const seconds = Number(value || 0);
+      if (Number.isFinite(seconds) && seconds > 0) {
+        audio.currentTime = seconds;
+      }
+    }
+    document.querySelectorAll('[data-start]').forEach(link => {
+      link.addEventListener('click', event => {
+        if (!audio) return;
+        event.preventDefault();
+        const seconds = Number(link.dataset.start || 0);
+        history.replaceState(null, '', '?t=' + Math.round(seconds));
+        audio.currentTime = seconds;
+        audio.play().catch(() => {});
+      });
+    });
+    audio?.addEventListener('loadedmetadata', seekFromLocation, { once: true });
+  </script>
+  <script src="/js/admin-presence.js?v=2"></script>
+</body>
+</html>

@@ -1,5 +1,33 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0"><channel><title>Matthew Brensilver Dharma Talks</title><link>https://jeffharr.is/dharma/brensilver/</link><description>A merged podcast feed of Matthew Brensilver Dharma talks from AudioDharma and Dharma Seed.</description><language>en</language><lastBuildDate>Sat, 21 Nov 2026 12:00:00 +0000</lastBuildDate><atom:link href="https://jeffharr.is/dharma/brensilver/feed.xml" rel="self" type="application/rss+xml" /><image><url>https://jeffharr.is/dharma/brensilver/artwork/matthew-brensilver-podcast-cover.jpg</url><title>Matthew Brensilver Dharma Talks</title><link>https://jeffharr.is/dharma/brensilver/</link></image><itunes:author>Matthew Brensilver</itunes:author><itunes:summary>A merged podcast feed of Matthew Brensilver Dharma talks from AudioDharma and Dharma Seed.</itunes:summary><itunes:explicit>no</itunes:explicit><itunes:image href="https://jeffharr.is/dharma/brensilver/artwork/matthew-brensilver-podcast-cover.jpg" /><itunes:category text="Religion &amp; Spirituality"><itunes:category text="Buddhism" /></itunes:category><item><title>Into the Silence</title><link>https://jeffharr.is/dharma/brensilver/talks/audiodharma-26726/</link><pubDate>Sat, 21 Nov 2026 12:00:00 +0000</pubDate><guid isPermaLink="false">audiodharma:26726</guid><description>What happens when the mind stops treating noise, thought, and self-story as enemies? The talk moves from the social awkwardness of misread timing into a meditation on silence as something we can sometimes hear, sometimes become, and not force by will. Along the way, it connects practice to greed, hatred, and delusion, to the bodily sense of contraction and spaciousness, and finally to finitude: the horizon of one life, and the larger lineage we are part of.
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0"><channel><title>Matthew Brensilver Dharma Talks</title><link>https://jeffharr.is/dharma/brensilver/</link><description>A merged podcast feed of Matthew Brensilver Dharma talks from AudioDharma and Dharma Seed.</description><language>en</language><lastBuildDate>Wed, 25 Nov 2026 12:00:00 +0000</lastBuildDate><atom:link href="https://jeffharr.is/dharma/brensilver/feed.xml" rel="self" type="application/rss+xml" /><image><url>https://jeffharr.is/dharma/brensilver/artwork/matthew-brensilver-podcast-cover.jpg</url><title>Matthew Brensilver Dharma Talks</title><link>https://jeffharr.is/dharma/brensilver/</link></image><itunes:author>Matthew Brensilver</itunes:author><itunes:summary>A merged podcast feed of Matthew Brensilver Dharma talks from AudioDharma and Dharma Seed.</itunes:summary><itunes:explicit>no</itunes:explicit><itunes:image href="https://jeffharr.is/dharma/brensilver/artwork/matthew-brensilver-podcast-cover.jpg" /><itunes:category text="Religion &amp; Spirituality"><itunes:category text="Buddhism" /></itunes:category><item><title>Question on one-upping others</title><link>https://jeffharr.is/dharma/brensilver/talks/audiodharma-26750/</link><pubDate>Wed, 25 Nov 2026 12:00:00 +0000</pubDate><guid isPermaLink="false">audiodharma:26750</guid><description>What happens when the mind keeps turning comparison into a way of making a self? The talk traces one-upmanship, envy, arrogance, and self-deprecation back to the wish to be seen and valued, then asks what it would mean to step out of that measuring altogether. It moves toward a quieter refuge: being clearly known, loosening the grip of specialness, and finding ground in loving acceptance rather than self-improvement.
+
+Chapters:
+00:20 The question of one-upmanship
+02:04 Selfhood under pressure
+03:56 How comparison builds self
+06:34 Stepping out of ranking
+08:38 From envy to clear seeing
+11:34 Specialness as a dead end
+15:14 The immeasurables
+16:16 Stopping and accepting
+
+Source: AudioDharma
+
+Original page: https://www.audiodharma.org/talks/26750</description><enclosure url="https://audiodharma.us-east-1.linodeobjects.com/talks/26750/20261125-matthew_brensilver-imc-question_on_one-upping_others.mp3" length="0" type="audio/mpeg" /><itunes:author>Matthew Brensilver</itunes:author><itunes:explicit>no</itunes:explicit><itunes:duration>18:46</itunes:duration><itunes:summary>What happens when the mind keeps turning comparison into a way of making a self? The talk traces one-upmanship, envy, arrogance, and self-deprecation back to the wish to be seen and valued, then asks what it would mean to step out of that measuring altogether. It moves toward a quieter refuge: being clearly known, loosening the grip of specialness, and finding ground in loving acceptance rather than self-improvement.
+
+Chapters:
+00:20 The question of one-upmanship
+02:04 Selfhood under pressure
+03:56 How comparison builds self
+06:34 Stepping out of ranking
+08:38 From envy to clear seeing
+11:34 Specialness as a dead end
+15:14 The immeasurables
+16:16 Stopping and accepting
+
+Source: AudioDharma
+
+Original page: https://www.audiodharma.org/talks/26750</itunes:summary><itunes:image href="https://jeffharr.is/dharma/brensilver/artwork/audiodharma-26750.jpg" /><media:thumbnail url="https://jeffharr.is/dharma/brensilver/artwork/audiodharma-26750.jpg" width="1024" height="1024" /><podcast:chapters url="https://jeffharr.is/dharma/brensilver/chapters/audiodharma-26750.json" type="application/json+chapters" /></item><item><title>Into the Silence</title><link>https://jeffharr.is/dharma/brensilver/talks/audiodharma-26726/</link><pubDate>Sat, 21 Nov 2026 12:00:00 +0000</pubDate><guid isPermaLink="false">audiodharma:26726</guid><description>What happens when the mind stops treating noise, thought, and self-story as enemies? The talk moves from the social awkwardness of misread timing into a meditation on silence as something we can sometimes hear, sometimes become, and not force by will. Along the way, it connects practice to greed, hatred, and delusion, to the bodily sense of contraction and spaciousness, and finally to finitude: the horizon of one life, and the larger lineage we are part of.
 
 Chapters:
 00:00 Opening with timing

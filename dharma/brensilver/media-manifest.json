@@ -1,6 +1,18 @@
 {
   "chapters": [
     {
+      "talk_id": "audiodharma:26750",
+      "key": "chapters/audiodharma-26750.json",
+      "source_path": "chapters/audiodharma-26750.json",
+      "url": "https://jeffharr.is/dharma/brensilver/chapters/audiodharma-26750.json"
+    },
+    {
+      "talk_id": "audiodharma:26749",
+      "key": "chapters/audiodharma-26749.json",
+      "source_path": "chapters/audiodharma-26749.json",
+      "url": "https://jeffharr.is/dharma/brensilver/chapters/audiodharma-26749.json"
+    },
+    {
       "talk_id": "audiodharma:26726",
       "key": "chapters/audiodharma-26726.json",
       "source_path": "chapters/audiodharma-26726.json",
@@ -4436,6 +4448,18 @@
     }
   ],
   "artwork": [
+    {
+      "talk_id": "audiodharma:26750",
+      "key": "artwork/audiodharma-26750.jpg",
+      "source_path": "artwork/audiodharma-26750.jpg",
+      "url": "https://jeffharr.is/dharma/brensilver/artwork/audiodharma-26750.jpg"
+    },
+    {
+      "talk_id": "audiodharma:26749",
+      "key": "artwork/audiodharma-26749.jpg",
+      "source_path": "artwork/audiodharma-26749.jpg",
+      "url": "https://jeffharr.is/dharma/brensilver/artwork/audiodharma-26749.jpg"
+    },
     {
       "talk_id": "audiodharma:26726",
       "key": "artwork/audiodharma-26726.jpg",

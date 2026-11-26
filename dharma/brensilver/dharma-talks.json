@@ -1,5 +1,99 @@
 [
   {
+    "id": "audiodharma:26750",
+    "source": "AudioDharma",
+    "source_id": "26750",
+    "title": "Question on one-upping others",
+    "speaker": "Matthew Brensilver",
+    "published_at": "2026-11-25T12:00:00+00:00",
+    "link": "https://www.audiodharma.org/talks/26750",
+    "audio_url": "https://audiodharma.us-east-1.linodeobjects.com/talks/26750/20261125-matthew_brensilver-imc-question_on_one-upping_others.mp3",
+    "audio_type": "audio/mpeg",
+    "audio_length": null,
+    "duration": "18:46",
+    "description": "AudioDharma talk by Matthew Brensilver.",
+    "image_url": "https://jeffharr.is/dharma/brensilver/artwork/matthew-brensilver-podcast-cover.jpg",
+    "canonical_url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26750/",
+    "podcast_description": "What happens when the mind keeps turning comparison into a way of making a self? The talk traces one-upmanship, envy, arrogance, and self-deprecation back to the wish to be seen and valued, then asks what it would mean to step out of that measuring altogether. It moves toward a quieter refuge: being clearly known, loosening the grip of specialness, and finding ground in loving acceptance rather than self-improvement.",
+    "short_summary": "The talk examines one-upmanship and comparison as forms of selfing, and points toward deep acceptance and the immeasurables as a way out.",
+    "episode_image_url": "https://jeffharr.is/dharma/brensilver/artwork/audiodharma-26750.jpg",
+    "chapters_url": "https://jeffharr.is/dharma/brensilver/chapters/audiodharma-26750.json",
+    "chapters": [
+      {
+        "start": 20.0,
+        "title": "The question of one-upmanship",
+        "description": "An anonymous question lays out how comparison can dominate conversation, ambition, and even humility.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26750/?t=20",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 124.0,
+        "title": "Selfhood under pressure",
+        "description": "The talk frames Dharma as loosening attachment to autobiography, with a little playfulness helping reveal the ego's seriousness.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26750/?t=124",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 236.0,
+        "title": "How comparison builds self",
+        "description": "Social comparison is named as a core way the self gets built, and as a source of suffering that feels both deep and almost evolutionary.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26750/?t=236",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 394.0,
+        "title": "Stepping out of ranking",
+        "description": "The talk turns to the Buddha's teaching on moving beyond better, worse, and even equal, while noting how envy wounds self-importance.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26750/?t=394",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 518.0,
+        "title": "From envy to clear seeing",
+        "description": "The focus shifts from egoic sting to the relief of being known clearly, not admired, and to the value of intimacy that includes strengths and limits.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26750/?t=518",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 694.0,
+        "title": "Specialness as a dead end",
+        "description": "The talk argues that the urge to be special never satisfies and distorts relationship, while ordinary being-known becomes the real longing.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26750/?t=694",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 914.0,
+        "title": "The immeasurables",
+        "description": "The Brahma-viharas are presented as love beyond mine and yours, with the Gota Sutta used to link greed, aversion, and delusion to measurement.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26750/?t=914",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 976.0,
+        "title": "Stopping and accepting",
+        "description": "A quote from Ajahn Sucitto frames selfing as endless busyness, and the closing emphasis is on loving acceptance as the real ground.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26750/?t=976",
+        "img": null,
+        "toc": true
+      }
+    ],
+    "venue": null,
+    "series": null,
+    "tags": [],
+    "transcript": {
+      "status": "pending",
+      "url": null,
+      "text_path": null
+    }
+  },
+  {
     "id": "audiodharma:26726",
     "source": "AudioDharma",
     "source_id": "26726",
