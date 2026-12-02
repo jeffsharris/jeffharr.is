@@ -1,5 +1,209 @@
 [
   {
+    "id": "dharmaseed:100726",
+    "source": "Dharma Seed",
+    "source_id": "100726",
+    "title": "Monday Night Meditation",
+    "speaker": "Matthew Brensilver",
+    "published_at": "2026-11-30T18:30:00+00:00",
+    "link": "https://dharmaseed.org/talks/100726/",
+    "audio_url": "https://dharmaseed.org/talks/100726/20261130-Matthew_Brensilver-SR-monday_night_meditation-100726.mp3?rss=",
+    "audio_type": "audio/mpeg",
+    "audio_length": 61016463,
+    "duration": "42:19",
+    "description": "(Spirit Rock Meditation Center)",
+    "image_url": "https://jeffharr.is/dharma/brensilver/artwork/matthew-brensilver-podcast-cover.jpg",
+    "canonical_url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100726/",
+    "podcast_description": "What happens when meditation stops being a project and becomes a way of letting yourself be known? The talk moves from settling posture and softening effort into a close look at how thinking tries to manage feeling, then points toward a simpler practice of resting with breath, sensation, and the wide field of awareness. Over and over, it returns to the possibility that beneath the stories and alarms there is space, safety, and stillness.",
+    "short_summary": "A guided meditation and talk on softening effort, meeting emotional alarms with awareness, and resting in the stillness beyond self-story.",
+    "episode_image_url": "https://jeffharr.is/dharma/brensilver/artwork/dharmaseed-100726.jpg",
+    "chapters_url": "https://jeffharr.is/dharma/brensilver/chapters/dharmaseed-100726.json",
+    "chapters": [
+      {
+        "start": 0.72,
+        "title": "Welcome and orientation",
+        "description": "The talk opens with greetings, a brief outline of the evening, and an invitation into a posture that balances alertness and relaxation.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100726/?t=1",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 61.5,
+        "title": "Settling the body",
+        "description": "Attention is brought to relaxing the face, shoulders, hands, and belly, and to letting the body be supported by gravity.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100726/?t=62",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 238.5,
+        "title": "No center to knowing",
+        "description": "The speaker challenges the sense that awareness has a fixed seat, suggesting that the feeling of watching the mind is itself more thinking.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100726/?t=238",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 427.5,
+        "title": "Leaving ourselves alone",
+        "description": "The practice shifts toward releasing the urge to force experience, and toward simple contact with breathing without trying to make anything happen.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100726/?t=428",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 746.5,
+        "title": "Simple attention to breath",
+        "description": "The instruction becomes very plain: stay with the beginning and end of the inhale, and notice how trying to fix oneself can be another form of restlessness.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100726/?t=746",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 1126.5,
+        "title": "Alarm and patience",
+        "description": "The talk explores how bodily feeling can register as alarm, how thought rushes in to control it, and how awareness, love, and patience meet that urgency.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100726/?t=1126",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 1453.952,
+        "title": "Coming home to imperfection",
+        "description": "Rather than sorting experience into pleasant and unpleasant, the practice learns to receive imperfection and to trust that this can signal enough safety to let go.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100726/?t=1454",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 1980.512,
+        "title": "Opening awareness",
+        "description": "Awareness widens in all directions, becoming less selective and more open to all phenomena, with the instruction to let silence move through the body.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100726/?t=1981",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 2240.112,
+        "title": "Beyond story, stillness",
+        "description": "The talk closes by pointing to the space beyond self-story, repeating stillness as an experience to rest in before the break and return.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100726/?t=2240",
+        "img": null,
+        "toc": true
+      }
+    ],
+    "venue": "Spirit Rock Meditation Center",
+    "series": null,
+    "tags": [],
+    "transcript": {
+      "status": "pending",
+      "url": null,
+      "text_path": null
+    }
+  },
+  {
+    "id": "dharmaseed:100727",
+    "source": "Dharma Seed",
+    "source_id": "100727",
+    "title": "Reflections On The Four Noble Truths",
+    "speaker": "Matthew Brensilver",
+    "published_at": "2026-11-30T17:30:00+00:00",
+    "link": "https://dharmaseed.org/talks/100727/",
+    "audio_url": "https://dharmaseed.org/talks/100727/20261130-Matthew_Brensilver-SR-reflections_on_the_four_noble_truths-100727.mp3?rss=",
+    "audio_type": "audio/mpeg",
+    "audio_length": 89432667,
+    "duration": "62:02",
+    "description": "(Spirit Rock Meditation Center)",
+    "image_url": "https://jeffharr.is/dharma/brensilver/artwork/matthew-brensilver-podcast-cover.jpg",
+    "canonical_url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100727/",
+    "podcast_description": "What if the problem is not that life hurts, but that we keep trying to own what cannot be owned? This talk reframes the Four Noble Truths as a diagnosis of unquenchability, uncertainty, and unpossessability, then follows that diagnosis into practice: stopping the compulsive drive to fix, softening into stillness, and letting mind-training become a ground for clarity. The arc moves from nervous system and habit, through fear and surrender, toward a quieter confidence that love, not willfulness, can hold what changes.",
+    "short_summary": "A reflection on the Four Noble Truths as a diagnosis of compulsive grasping, leading toward stillness, love, and a less defended kind of freedom.",
+    "episode_image_url": "https://jeffharr.is/dharma/brensilver/artwork/dharmaseed-100727.jpg",
+    "chapters_url": "https://jeffharr.is/dharma/brensilver/chapters/dharmaseed-100727.json",
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Habit and the nervous system",
+        "description": "The talk opens by framing Dharma practice as retraining habit so the nervous system can become an ally rather than an enemy.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100727/?t=0",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 96.08,
+        "title": "What is the real problem?",
+        "description": "The speaker asks what we are actually trying to solve and suggests that the deeper issue is mistaking ownership and acquisition for peace.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100727/?t=96",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 268.08,
+        "title": "The diagnosis of dukkha",
+        "description": "The First Noble Truth is recast as three characteristics: unquenchability, uncertainty, and unpossessability.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100727/?t=268",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 389.08,
+        "title": "Craving, wanting, and non-freedom",
+        "description": "The talk explores how wanting differs from getting, how compulsivity binds suffering, and why the opposite of freedom is not pain but drivenness.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100727/?t=389",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 843.08,
+        "title": "The cause and the wish to stop",
+        "description": "The second noble truth is discussed as the burden of craving, then the Angulimala story is used to point toward a deeper stopping than aversion or suppression.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100727/?t=843",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 1291.396,
+        "title": "Release, grace, and refuge",
+        "description": "The third noble truth is described as the end of the heart's burden, and practice is presented as something that includes effort but also grace.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100727/?t=1291",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 1666.076,
+        "title": "Ethics and mind training",
+        "description": "The talk turns to sīla, samādhi, and paññā, emphasizing ethical sensitivity, making the heart a refuge, and training the mind because it conditions experience.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100727/?t=1666",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 2116.676,
+        "title": "Stillness, wisdom, and not clinging",
+        "description": "Samadhi is described as a temporary resolution of ambivalence, wisdom as clearer prediction about happiness, and retreat as a place where familiar coping stories loosen.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100727/?t=2117",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 2600.267,
+        "title": "Questions on fear and surrender",
+        "description": "In dialogue, the speaker explores fear, trust, forgiveness, and grace, ending with the thought that people begin to sound like themselves when the Dharma becomes intimate.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100727/?t=2600",
+        "img": null,
+        "toc": true
+      }
+    ],
+    "venue": "Spirit Rock Meditation Center",
+    "series": null,
+    "tags": [],
+    "transcript": {
+      "status": "pending",
+      "url": null,
+      "text_path": null
+    }
+  },
+  {
     "id": "audiodharma:26750",
     "source": "AudioDharma",
     "source_id": "26750",
