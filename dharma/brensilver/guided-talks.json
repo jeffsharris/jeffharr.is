@@ -1,5 +1,107 @@
 [
   {
+    "id": "audiodharma:26789",
+    "source": "AudioDharma",
+    "source_id": "26789",
+    "title": "Guided Meditation: Consenting to imperfection",
+    "speaker": "Matthew Brensilver",
+    "published_at": "2026-12-02T12:00:00+00:00",
+    "link": "https://www.audiodharma.org/talks/26789",
+    "audio_url": "https://audiodharma.us-east-1.linodeobjects.com/talks/26789/20261202-matthew_brensilver-imc-guided_meditation_consenting_to_imperfection.mp3",
+    "audio_type": "audio/mpeg",
+    "audio_length": null,
+    "duration": "26:20",
+    "description": "AudioDharma talk by Matthew Brensilver.",
+    "image_url": "https://jeffharr.is/dharma/brensilver/artwork/matthew-brensilver-podcast-cover.jpg",
+    "canonical_url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26789/",
+    "podcast_description": "What happens if this moment does not need to be improved, explained, or made to mean something about who you are? The talk moves from grounding and settling into a quiet acceptance of imperfection, then into a practice of meeting sensation without turning it into a story of success or failure. It closes with a more spacious sufficiency: no progress to chase, nothing to revenge for, and a life that can be lived as it is.",
+    "short_summary": "A guided meditation on consenting to imperfection, releasing achievement-minded practice, and resting in sufficiency.",
+    "episode_image_url": "https://jeffharr.is/dharma/brensilver/artwork/audiodharma-26789.jpg",
+    "chapters_url": "https://jeffharr.is/dharma/brensilver/chapters/audiodharma-26789.json",
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Settling In",
+        "description": "The practice begins with finding the ground and allowing a subtle sense of ease.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26789/?t=0",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 70.64,
+        "title": "This Moment Is Enough",
+        "description": "The talk opens the central reflection that no one knows how life is supposed to be, and invites a consent to what is already unfolding.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26789/?t=71",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 218.0,
+        "title": "Consent to Imperfection",
+        "description": "Acceptance widens to loose ends, raggedness, and the ordinary dislike of what is here.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26789/?t=218",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 297.12,
+        "title": "Where Attention Rests",
+        "description": "Attention is guided to breathing, sound, silence, and the movement of the mind's spotlighting function.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26789/?t=297",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 469.92,
+        "title": "Let Pain Mean Nothing",
+        "description": "The instruction is to meet pleasure and pain without making them into identity, morality, or explanation.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26789/?t=470",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 558.04,
+        "title": "No Progress, No Regress",
+        "description": "A repetitive refrain undercuts self-evaluation and the urge to measure practice as achievement.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26789/?t=558",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 792.96,
+        "title": "Hope, Fear, and What Is Here",
+        "description": "The talk reflects on overthinking and the poignancy of wanting what is already present, including even imperfection.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26789/?t=793",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 1306.382,
+        "title": "Just to Be Alive",
+        "description": "A Suzuki Roshi line is introduced to point toward sufficiency and the simple fact of being alive.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26789/?t=1306",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 1521.382,
+        "title": "Nothing to Revenge For",
+        "description": "The closing phrases turn toward gratitude, non-vengefulness, and a shared humanity.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26789/?t=1521",
+        "img": null,
+        "toc": true
+      }
+    ],
+    "venue": null,
+    "series": null,
+    "tags": [],
+    "transcript": {
+      "status": "pending",
+      "url": null,
+      "text_path": null
+    }
+  },
+  {
     "id": "audiodharma:26749",
     "source": "AudioDharma",
     "source_id": "26749",

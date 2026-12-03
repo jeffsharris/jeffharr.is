@@ -1,5 +1,99 @@
 [
   {
+    "id": "audiodharma:26788",
+    "source": "AudioDharma",
+    "source_id": "26788",
+    "title": "Cycles of Reification and Dereification",
+    "speaker": "Matthew Brensilver",
+    "published_at": "2026-12-02T12:00:00+00:00",
+    "link": "https://www.audiodharma.org/talks/26788",
+    "audio_url": "https://audiodharma.us-east-1.linodeobjects.com/talks/26788/20261202-matthew_brensilver-imc-cycles_of_reification_and_dereification.mp3",
+    "audio_type": "audio/mpeg",
+    "audio_length": null,
+    "duration": "15:37",
+    "description": "AudioDharma talk by Matthew Brensilver.",
+    "image_url": "https://jeffharr.is/dharma/brensilver/artwork/matthew-brensilver-podcast-cover.jpg",
+    "canonical_url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26788/",
+    "podcast_description": "When does it help to make experience feel solid, and when does that solidity become a trap? The talk traces how the mind alternates between reifying thoughts, emotions, stories, and identities, and then loosening them through dereification. Rather than treating one side as right and the other as wrong, it presents practice as learning the rhythm between stability and release.",
+    "short_summary": "A meditation on how practice moves between making experience solid and letting it dissolve.",
+    "episode_image_url": "https://jeffharr.is/dharma/brensilver/artwork/audiodharma-26788.jpg",
+    "chapters_url": "https://jeffharr.is/dharma/brensilver/chapters/audiodharma-26788.json",
+    "chapters": [
+      {
+        "start": 30.0,
+        "title": "Picking the Right Teaching",
+        "description": "The talk opens with the idea that delusion often comes from choosing the wrong teaching for the moment, not from doing the opposite of the teachings.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26788/?t=30",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 86.0,
+        "title": "What Reification Means",
+        "description": "Reification is defined as taking thoughts, emotions, and perceptions as unquestioned reality, independent of mind and immediately given.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26788/?t=86",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 231.0,
+        "title": "How It Feels in Practice",
+        "description": "Examples show how reification appears as depression, mental images with force, or the sense of being a stable self behind the eyes.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26788/?t=231",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 352.0,
+        "title": "Mindfulness as Dereification",
+        "description": "The talk turns to mindfulness as seeing mental processes as mediated representations rather than direct contact with the world.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26788/?t=352",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 441.0,
+        "title": "Stability and Release",
+        "description": "Practice is described as a graceful cycle between grounding and dissolving, where stability can support change instead of opposing it.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26788/?t=441",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 543.0,
+        "title": "The Path Itself",
+        "description": "Even the path, its stories, and figures including the Buddha can be reified as sources of reverence and meaning.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26788/?t=543",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 639.0,
+        "title": "When Solidity Helps",
+        "description": "Samadhi, stories, and words are presented as wholesome forms of solidity that can hold pain, support meaning, and soften dread.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26788/?t=639",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 739.0,
+        "title": "The Practice Cycle",
+        "description": "The talk closes by describing practice and healing as repeated cycles of identification and release, where old grounds become stale and are let go.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26788/?t=739",
+        "img": null,
+        "toc": true
+      }
+    ],
+    "venue": null,
+    "series": null,
+    "tags": [],
+    "transcript": {
+      "status": "pending",
+      "url": null,
+      "text_path": null
+    }
+  },
+  {
     "id": "dharmaseed:100726",
     "source": "Dharma Seed",
     "source_id": "100726",
