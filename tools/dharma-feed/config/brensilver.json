@@ -50,6 +50,14 @@
       "venue": "Spirit Rock Meditation Center"
     },
     {
+      "type": "dharmaseed",
+      "name": "Dharma Seed",
+      "retreat_id": "7039",
+      "title": "An Undefended Heart: A Big Heart City Retreat",
+      "feed_url": "https://dharmaseed.org/feeds/retreat/7039/",
+      "include_speakers": ["Matthew Brensilver"]
+    },
+    {
       "type": "podcast_rss",
       "name": "AudioDharma",
       "id_prefix": "audiodharma",

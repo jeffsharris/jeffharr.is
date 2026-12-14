@@ -200,6 +200,27 @@ class SourceParsingTests(unittest.TestCase):
         self.assertIn("access_key=private-key", talks[0].link)
         self.assertIn("access_key=private-key", talks[0].audio_url)
 
+    def test_undefended_heart_retreat_filters_mixed_teacher_feed(self):
+        config = json.loads((Path(__file__).parents[1] / "config/brensilver.json").read_text())
+        source, = [s for s in config["sources"] if s.get("retreat_id") == "7039"]
+        self.assertEqual(source["feed_url"], "https://dharmaseed.org/feeds/retreat/7039/")
+        self.assertEqual(list(parse_dharmaseed_feed("<rss><channel/></rss>", source)), [])
+
+        speakers = ["Cara Lai", "Matthew Brensilver", "Vinny Ferraro, Matthew Brensilver"]
+        items = "".join(
+            f"""<item>
+              <title>{speaker}: Session {number}</title>
+              <link>https://dharmaseed.org/talks/{number}/</link>
+              <itunes:author>{speaker}</itunes:author>
+              <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+              <enclosure url="https://example.test/{number}.mp3" />
+            </item>"""
+            for number, speaker in enumerate(speakers, 1)
+        )
+        xml = f'<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"><channel>{items}</channel></rss>'
+        talks = list(parse_dharmaseed_feed(xml, source))
+        self.assertEqual([talk.id for talk in talks], ["dharmaseed:2", "dharmaseed:3"])
+
     def test_dharmaseed_feed_parser_strips_current_speaker_prefix(self):
         xml = """<?xml version="1.0" encoding="utf-8"?>
         <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
