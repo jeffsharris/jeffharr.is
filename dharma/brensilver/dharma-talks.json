@@ -1,5 +1,107 @@
 [
   {
+    "id": "dharmaseed:100923",
+    "source": "Dharma Seed",
+    "source_id": "100923",
+    "title": "Gravity, Grace, Will and Attention (Retreat at Spirit Rock)",
+    "speaker": "Matthew Brensilver",
+    "published_at": "2026-12-08T19:11:04+00:00",
+    "link": "https://dharmaseed.org/talks/100923/",
+    "audio_url": "https://dharmaseed.org/talks/100923/20261208-Matthew_Brensilver-SR-gravity_grace_will_and_attention_retreat_at_spirit_rock-100923.mp3?rss=",
+    "audio_type": "audio/mpeg",
+    "audio_length": 21353161,
+    "duration": "44:25",
+    "description": "(Spirit Rock Meditation Center)",
+    "image_url": "https://jeffharr.is/dharma/brensilver/artwork/matthew-brensilver-podcast-cover.jpg",
+    "canonical_url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100923/",
+    "podcast_description": "What if the point of practice is not to defeat suffering, but to become able to meet it without flinching? The talk moves from embodied mindfulness to the gap between knowing and realizing, then turns toward a quieter claim: insight ripens when the heart softens enough to receive reality. Using Simone Weil’s \"gravity and grace,\" Leonard Cohen, and stories of forgiveness and relapse, it explores how freedom may be found in the same place as heaviness, loss, and impermanence.",
+    "short_summary": "An exploration of how Dharma practice matures through embodiment, softening, and learning to meet suffering with attention, forgiveness, and grace.",
+    "episode_image_url": "https://jeffharr.is/dharma/brensilver/artwork/dharmaseed-100923.jpg",
+    "chapters_url": "https://jeffharr.is/dharma/brensilver/chapters/dharmaseed-100923.json",
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Body as the entry point",
+        "description": "The talk opens by grounding awakening in mindfulness of the body and insisting that Dharma is felt before it is understood.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100923/?t=0",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 95.0,
+        "title": "Knowing versus realizing",
+        "description": "A friend’s image of living in a dress rehearsal leads into the difference between intellectual familiarity and teachings becoming real.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100923/?t=95",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 236.0,
+        "title": "Learning readiness",
+        "description": "The speaker describes deep learning as something that requires softness, thawing, and a heart that is available rather than grasping for insight.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100923/?t=236",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 432.0,
+        "title": "Too much at once",
+        "description": "The talk explores how the three characteristics can overwhelm if taken in too hard or too fast, and why love and tenderness are part of becoming ready.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100923/?t=432",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 652.0,
+        "title": "Gravity and grace",
+        "description": "A turn toward Simone Weil frames suffering, finitude, and grace as inseparable, with practice creating space for what can flow in.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100923/?t=652",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 1005.0,
+        "title": "Cohen and the pull down",
+        "description": "Leonard Cohen’s art and late-life reflections are used to illuminate the beauty of falling, the inevitability of gravity, and the possibility of grace within it.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100923/?t=1005",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 1459.368,
+        "title": "Falling, consent, forgiveness",
+        "description": "The talk presses into willingness to fall, the limits of control, and forgiveness as a deep consent to imperfection and change.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100923/?t=1459",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 1773.528,
+        "title": "Attention instead of will",
+        "description": "Returning to Simone Weil, the speaker contrasts will with attention and introduces addiction and relapse as a concrete test of that teaching.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100923/?t=1774",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 2157.768,
+        "title": "Mercy and self-forgiveness",
+        "description": "A story of confession and being received with mercy opens into self-forgiveness, care for others, and a more spacious relationship to life, illness, and death.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100923/?t=2158",
+        "img": null,
+        "toc": true
+      }
+    ],
+    "venue": "Spirit Rock Meditation Center",
+    "series": "Retreat at Spirit Rock",
+    "tags": [],
+    "transcript": {
+      "status": "pending",
+      "url": null,
+      "text_path": null
+    }
+  },
+  {
     "id": "audiodharma:26788",
     "source": "AudioDharma",
     "source_id": "26788",

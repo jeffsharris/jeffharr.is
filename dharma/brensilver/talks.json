@@ -1,5 +1,303 @@
 [
   {
+    "id": "dharmaseed:100923",
+    "source": "Dharma Seed",
+    "source_id": "100923",
+    "title": "Gravity, Grace, Will and Attention (Retreat at Spirit Rock)",
+    "speaker": "Matthew Brensilver",
+    "published_at": "2026-12-08T19:11:04+00:00",
+    "link": "https://dharmaseed.org/talks/100923/",
+    "audio_url": "https://dharmaseed.org/talks/100923/20261208-Matthew_Brensilver-SR-gravity_grace_will_and_attention_retreat_at_spirit_rock-100923.mp3?rss=",
+    "audio_type": "audio/mpeg",
+    "audio_length": 21353161,
+    "duration": "44:25",
+    "description": "(Spirit Rock Meditation Center)",
+    "image_url": "https://jeffharr.is/dharma/brensilver/artwork/matthew-brensilver-podcast-cover.jpg",
+    "canonical_url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100923/",
+    "podcast_description": "What if the point of practice is not to defeat suffering, but to become able to meet it without flinching? The talk moves from embodied mindfulness to the gap between knowing and realizing, then turns toward a quieter claim: insight ripens when the heart softens enough to receive reality. Using Simone Weil’s \"gravity and grace,\" Leonard Cohen, and stories of forgiveness and relapse, it explores how freedom may be found in the same place as heaviness, loss, and impermanence.",
+    "short_summary": "An exploration of how Dharma practice matures through embodiment, softening, and learning to meet suffering with attention, forgiveness, and grace.",
+    "episode_image_url": "https://jeffharr.is/dharma/brensilver/artwork/dharmaseed-100923.jpg",
+    "chapters_url": "https://jeffharr.is/dharma/brensilver/chapters/dharmaseed-100923.json",
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Body as the entry point",
+        "description": "The talk opens by grounding awakening in mindfulness of the body and insisting that Dharma is felt before it is understood.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100923/?t=0",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 95.0,
+        "title": "Knowing versus realizing",
+        "description": "A friend’s image of living in a dress rehearsal leads into the difference between intellectual familiarity and teachings becoming real.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100923/?t=95",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 236.0,
+        "title": "Learning readiness",
+        "description": "The speaker describes deep learning as something that requires softness, thawing, and a heart that is available rather than grasping for insight.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100923/?t=236",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 432.0,
+        "title": "Too much at once",
+        "description": "The talk explores how the three characteristics can overwhelm if taken in too hard or too fast, and why love and tenderness are part of becoming ready.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100923/?t=432",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 652.0,
+        "title": "Gravity and grace",
+        "description": "A turn toward Simone Weil frames suffering, finitude, and grace as inseparable, with practice creating space for what can flow in.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100923/?t=652",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 1005.0,
+        "title": "Cohen and the pull down",
+        "description": "Leonard Cohen’s art and late-life reflections are used to illuminate the beauty of falling, the inevitability of gravity, and the possibility of grace within it.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100923/?t=1005",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 1459.368,
+        "title": "Falling, consent, forgiveness",
+        "description": "The talk presses into willingness to fall, the limits of control, and forgiveness as a deep consent to imperfection and change.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100923/?t=1459",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 1773.528,
+        "title": "Attention instead of will",
+        "description": "Returning to Simone Weil, the speaker contrasts will with attention and introduces addiction and relapse as a concrete test of that teaching.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100923/?t=1774",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 2157.768,
+        "title": "Mercy and self-forgiveness",
+        "description": "A story of confession and being received with mercy opens into self-forgiveness, care for others, and a more spacious relationship to life, illness, and death.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100923/?t=2158",
+        "img": null,
+        "toc": true
+      }
+    ],
+    "venue": "Spirit Rock Meditation Center",
+    "series": "Retreat at Spirit Rock",
+    "tags": [],
+    "transcript": {
+      "status": "pending",
+      "url": null,
+      "text_path": null
+    }
+  },
+  {
+    "id": "dharmaseed:100921",
+    "source": "Dharma Seed",
+    "source_id": "100921",
+    "title": "Guided Meditation: Breath, Sound and the Urgency of Feeling (Retreat at Spirit Rock)",
+    "speaker": "Matthew Brensilver",
+    "published_at": "2026-12-08T08:26:05+00:00",
+    "link": "https://dharmaseed.org/talks/100921/",
+    "audio_url": "https://dharmaseed.org/talks/100921/20261208-Matthew_Brensilver-SR-guided_meditation_breath_sound_and_the_urgency_of_feeling_retreat_at_spirit_rock-100921.mp3?rss=",
+    "audio_type": "audio/mpeg",
+    "audio_length": 72078725,
+    "duration": "50:00",
+    "description": "(Spirit Rock Meditation Center)",
+    "image_url": "https://jeffharr.is/dharma/brensilver/artwork/matthew-brensilver-podcast-cover.jpg",
+    "canonical_url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100921/",
+    "podcast_description": "What if the urgent feeling that seems to demand action is not a command, but a body-based experience that can be met, felt, and allowed to soften? The talk keeps returning to a simple practice: use breath or sound as a home base, then notice when tension, self-story, or urgency takes over and meet that too without defending against it. From there, the guidance widens into a gentler stance toward imperfection, a willingness to follow feeling all the way through, and a trust that even difficult states can lead toward kindness, peace, or love.",
+    "short_summary": "A guided meditation on using breath or sound as an anchor while meeting urgency, imperfection, and feeling with relaxation and kindness.",
+    "episode_image_url": "https://jeffharr.is/dharma/brensilver/artwork/dharmaseed-100921.jpg",
+    "chapters_url": "https://jeffharr.is/dharma/brensilver/chapters/dharmaseed-100921.json",
+    "chapters": [
+      {
+        "start": 112.0,
+        "title": "Settling the body",
+        "description": "The talk begins by inviting a comfortable posture and a relaxed, uncomplicated settling into practice.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100921/?t=112",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 207.84,
+        "title": "Tension and relaxation",
+        "description": "It names clinging, self-story, and resistance as forms of tension, then presents relaxation as a central part of the path.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100921/?t=208",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 424.32,
+        "title": "Meeting without defense",
+        "description": "The guidance turns to being undefended, meeting this moment without quarantining pain from joy or trying to control experience.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100921/?t=424",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 545.92,
+        "title": "Breath and sound",
+        "description": "A home base is established in the breathing or soundscape, with attention gently inclined there without forcing effort.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100921/?t=546",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 861.84,
+        "title": "Urgency in the body",
+        "description": "The talk explores how urgency is registered in the body and emotional circuits, and how to let feeling be feeling without believing every demand it makes.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100921/?t=862",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 1517.261,
+        "title": "Feeling to love",
+        "description": "The teaching widens into the idea that following feelings honestly can soften the heart and end in love, compassion, joy, kindness, or peace.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100921/?t=1517",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 2096.261,
+        "title": "Nothing needs to happen",
+        "description": "The talk returns to the paradox that practice can be about learning to be softened moment by moment, even when the moment is imperfect or urgent.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100921/?t=2096",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 2595.04,
+        "title": "Walking practice and nature",
+        "description": "The closing shifts to walking meditation, opening the eyes, drawing on nature, and allowing a different kind of ease than sitting practice.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100921/?t=2595",
+        "img": null,
+        "toc": true
+      }
+    ],
+    "venue": "Spirit Rock Meditation Center",
+    "series": "Retreat at Spirit Rock",
+    "tags": [],
+    "transcript": {
+      "status": "pending",
+      "url": null,
+      "text_path": null
+    }
+  },
+  {
+    "id": "dharmaseed:100917",
+    "source": "Dharma Seed",
+    "source_id": "100917",
+    "title": "Guided Meditation: Orienting towards Metta w/ Q & A (Retreat at Spirit Rock)",
+    "speaker": "Matthew Brensilver",
+    "published_at": "2026-12-07T16:09:56+00:00",
+    "link": "https://dharmaseed.org/talks/100917/",
+    "audio_url": "https://dharmaseed.org/talks/100917/20261207-Matthew_Brensilver-SR-guided_meditation_orienting_towards_metta_w_q_a_retreat_at_spirit_rock-100917.mp3?rss=",
+    "audio_type": "audio/mpeg",
+    "audio_length": 21100919,
+    "duration": "43:54",
+    "description": "(Spirit Rock Meditation Center)",
+    "image_url": "https://jeffharr.is/dharma/brensilver/artwork/matthew-brensilver-podcast-cover.jpg",
+    "canonical_url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100917/",
+    "podcast_description": "What if metta is not a way to feel better, but a way to meet suffering without flinching? The talk frames loving-kindness as a wisdom-infused heart practice: warm, measureless, and not naive, because it is shaped by grief, finitude, and the realities of dukkha. After a guided meditation, the Q&A returns to the question of how love can hold pain, memory, and the ordinary goodness that practice gradually reveals.",
+    "short_summary": "A guided metta practice followed by Q&A on how loving-kindness can be wise, unsentimental, and strong enough to meet suffering.",
+    "episode_image_url": "https://jeffharr.is/dharma/brensilver/artwork/dharmaseed-100917.jpg",
+    "chapters_url": "https://jeffharr.is/dharma/brensilver/chapters/dharmaseed-100917.json",
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Setting the heart practice",
+        "description": "The talk opens by placing metta within the day's heart practice and distinguishing it from any attempt to force the heart open.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100917/?t=0",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 158.52,
+        "title": "Four species of love",
+        "description": "The Brahma-viharas are introduced as four kinds of love—metta, compassion, sympathetic joy, and equanimity—each fitting a different situation.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100917/?t=159",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 262.48,
+        "title": "Measureless and nonnaive",
+        "description": "The speaker describes metta as warmth without possession or control, and as a love that is not measured by worthiness or deserving.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100917/?t=262",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 541.24,
+        "title": "Finding a doorway",
+        "description": "The guided meditation begins with relaxing, sensing the mind's habits of safety-seeking, and finding a personal doorway into care or tenderness.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100917/?t=541",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 827.32,
+        "title": "Being seen with care",
+        "description": "The practice uses an image of being held in the gaze of deep love, then turns toward phrases such as 'May I be all right' and the feeling of one's own goodness.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100917/?t=827",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 1213.702,
+        "title": "Love meets grief",
+        "description": "The meditation and brief reflection show how metta can draw up grief or anger and meet them gently, without losing the thread of care.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100917/?t=1214",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 1633.702,
+        "title": "Widening to all beings",
+        "description": "Self-kindness deepens into wishes for all beings, with repeated phrases of well-being and peace that do not deny war, poverty, or suffering.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100917/?t=1634",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 1979.702,
+        "title": "Naivete and the near enemy",
+        "description": "In the Q&A, the speaker explains why the near enemy of loving-kindness can be naivete: a love uninformed by grief, suffering, or the full terrain of life.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100917/?t=1980",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 2229.702,
+        "title": "Love as shelter",
+        "description": "The final questions return to love as necessity, a shelter that gives suffering a place to belong and helps wounds, memory, and the inner life become more integrated.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/dharmaseed-100917/?t=2230",
+        "img": null,
+        "toc": true
+      }
+    ],
+    "venue": "Spirit Rock Meditation Center",
+    "series": "Retreat at Spirit Rock",
+    "tags": [],
+    "transcript": {
+      "status": "pending",
+      "url": null,
+      "text_path": null
+    }
+  },
+  {
     "id": "audiodharma:26789",
     "source": "AudioDharma",
     "source_id": "26789",
