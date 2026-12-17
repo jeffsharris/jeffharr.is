@@ -1,5 +1,107 @@
 [
   {
+    "id": "audiodharma:26897",
+    "source": "AudioDharma",
+    "source_id": "26897",
+    "title": "Guided Meditation: Restricting and Enriching Information",
+    "speaker": "Matthew Brensilver",
+    "published_at": "2026-12-16T12:00:00+00:00",
+    "link": "https://www.audiodharma.org/talks/26897",
+    "audio_url": "https://audiodharma.us-east-1.linodeobjects.com/talks/26897/20261216-matthew_brensilver-imc-guided_meditation_restricting_and_enriching_information.mp3",
+    "audio_type": "audio/mpeg",
+    "audio_length": null,
+    "duration": "28:34",
+    "description": "AudioDharma talk by Matthew Brensilver.",
+    "image_url": "https://jeffharr.is/dharma/brensilver/artwork/matthew-brensilver-podcast-cover.jpg",
+    "canonical_url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26897/",
+    "podcast_description": "How can practice both narrow and open attention at once: setting aside the noise of daily life without forcing anything away? The talk frames meditation as gently shrinking the aperture of attention, taking refuge in the body and breath, and letting other concerns rest in the background. From that simplicity, awareness can widen again into the full sensory field, with less grasping and more steadiness.",
+    "short_summary": "A guided meditation on gently restricting attention, then reopening to experience without grasping.",
+    "episode_image_url": "https://jeffharr.is/dharma/brensilver/artwork/audiodharma-26897.jpg",
+    "chapters_url": "https://jeffharr.is/dharma/brensilver/chapters/audiodharma-26897.json",
+    "chapters": [
+      {
+        "start": 61.0,
+        "title": "Settling In",
+        "description": "The talk begins by inviting a posture and a simple readiness to meditate.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26897/?t=61",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 110.0,
+        "title": "Begin More Slowly",
+        "description": "Instead of forcing a technique, the instruction is to slow down what feels like the beginning of meditation and notice what is already here.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26897/?t=110",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 169.0,
+        "title": "What Needs To Begin",
+        "description": "The guidance turns toward inquiry, asking what actually needs to start and what is already present.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26897/?t=169",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 261.0,
+        "title": "Background And Foreground",
+        "description": "The practice is described as taking refuge and gently moving much of life into the background while using body, breath, sound, silence, space, or love as foreground.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26897/?t=261",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 348.0,
+        "title": "Protecting The Senses",
+        "description": "The talk emphasizes making life a little smaller for these minutes, shrinking the aperture of attention so experience becomes less overwhelming.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26897/?t=348",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 611.0,
+        "title": "Safety, Not Force",
+        "description": "Rather than forcing concentration, the instruction is to let things feel safe enough for more and more to rest in the background.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26897/?t=611",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 821.0,
+        "title": "Opening To Phenomena",
+        "description": "From simplicity, attention opens to the fullness of sensory life, meeting phenomena with sensitivity and little grasping.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26897/?t=821",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 1148.0,
+        "title": "Awakening And Refuge",
+        "description": "The talk names how awareness collapses when something seems more important than being awake, then points to disenchantment and the limits of willfulness.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26897/?t=1148",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 1524.204,
+        "title": "Awareness As Refuge",
+        "description": "The meditation closes by returning to awareness itself as a refuge.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26897/?t=1524",
+        "img": null,
+        "toc": true
+      }
+    ],
+    "venue": null,
+    "series": null,
+    "tags": [],
+    "transcript": {
+      "status": "pending",
+      "url": null,
+      "text_path": null
+    }
+  },
+  {
     "id": "dharmaseed:100921",
     "source": "Dharma Seed",
     "source_id": "100921",

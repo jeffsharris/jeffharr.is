@@ -1,5 +1,107 @@
 [
   {
+    "id": "audiodharma:26898",
+    "source": "AudioDharma",
+    "source_id": "26898",
+    "title": "Short Talk: too much, too fast, in the absence of love",
+    "speaker": "Matthew Brensilver",
+    "published_at": "2026-12-16T12:00:00+00:00",
+    "link": "https://www.audiodharma.org/talks/26898",
+    "audio_url": "https://audiodharma.us-east-1.linodeobjects.com/talks/26898/20261216-matthew_brensilver-imc-short_talk_too_much_too_fast_in_the_absence_of_love.mp3",
+    "audio_type": "audio/mpeg",
+    "audio_length": null,
+    "duration": "14:49",
+    "description": "AudioDharma talk by Matthew Brensilver.",
+    "image_url": "https://jeffharr.is/dharma/brensilver/artwork/matthew-brensilver-podcast-cover.jpg",
+    "canonical_url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26898/",
+    "podcast_description": "What if the pace of awakening matters as much as what is seen? The talk traces a Dharma path that alternates between less information and more information: seclusion and concentration on one side, vipassana and sharpened clarity on the other. From there it turns to trauma as too much reality arriving too fast, and suggests that love is what allows suffering, impermanence, and not-self to be digested rather than only endured.",
+    "short_summary": "A talk on how practice balances restraint and clarity, and how love makes it possible to absorb difficult truth without being overwhelmed.",
+    "episode_image_url": "https://jeffharr.is/dharma/brensilver/artwork/audiodharma-26898.jpg",
+    "chapters_url": "https://jeffharr.is/dharma/brensilver/chapters/audiodharma-26898.json",
+    "chapters": [
+      {
+        "start": 12.0,
+        "title": "A nuanced relation",
+        "description": "The talk begins by framing Dharma practice as a wise, changing relationship to information: sometimes reducing it, sometimes increasing it, and gradually improving its quality.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26898/?t=12",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 48.0,
+        "title": "Less information",
+        "description": "Seclusion, concentration, and tranquility are presented as a narrowing of the attentional aperture, where much of life becomes background and the mind steps back from the flood of samsara.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26898/?t=48",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 90.0,
+        "title": "More information",
+        "description": "Vipassana is described as greatly increasing sensory clarity and the number of moments noticed, until awareness is saturated with detail.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26898/?t=90",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 158.0,
+        "title": "Wisdom needs pacing",
+        "description": "The talk emphasizes that both restricting and enriching information lead toward wisdom, but only if the process is paced carefully and accompanied by faith, love, and courage.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26898/?t=158",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 256.0,
+        "title": "Three marks, slowly",
+        "description": "Dharma is compared to exposure therapy for samsara: impermanence, unsatisfactoriness, and not-self are gradually acclimatized to, because taking them in all at once would be destabilizing.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26898/?t=256",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 371.0,
+        "title": "Trauma and overload",
+        "description": "Trauma is proposed as too much information too quickly in the absence of love, a sudden fracturing of the story of self and world that leaves people with the wrong lessons.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26898/?t=371",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 484.0,
+        "title": "Relearning safety",
+        "description": "The talk turns to shame, blame, and unsafe assumptions, then points toward starting small, reconnecting with goodness, and transforming pain into insight about the three characteristics.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26898/?t=484",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 611.0,
+        "title": "Love as midwife",
+        "description": "The speaker describes post-traumatic growth as a sacred, alchemical change in which awareness and kindness sweeten bitterness and love becomes the midwife of insight.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26898/?t=611",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 764.0,
+        "title": "Recovered meaning",
+        "description": "The closing section names several dimensions of post-traumatic growth, returns to the reclaiming of what was torn, and ends with a quoted image of vast, shattered love greeting sorrow everywhere.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26898/?t=764",
+        "img": null,
+        "toc": true
+      }
+    ],
+    "venue": null,
+    "series": null,
+    "tags": [],
+    "transcript": {
+      "status": "pending",
+      "url": null,
+      "text_path": null
+    }
+  },
+  {
     "id": "dharmaseed:100923",
     "source": "Dharma Seed",
     "source_id": "100923",
