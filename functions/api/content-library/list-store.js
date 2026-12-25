@@ -1,5 +1,4 @@
 import {
-  getItemById,
   getListBySlug,
   getListEntry,
   upsertListEntry
@@ -104,7 +103,10 @@ async function removeFavorite({ db, payload, env }) {
     return { ok: false, status: 404, error: 'Favorites list not found' };
   }
 
-  const lookup = await resolveContentLookup({ db, payload, env });
+  // The membership query already joins items and returns the canonical key.
+  const lookup = payload?.itemId
+    ? { itemId: String(payload.itemId).trim() }
+    : await resolveContentLookup({ db, payload, env });
   const entry = await getStarredEntryForLookup(db, list.id, lookup);
   if (!entry) {
     return { ok: false, status: 404, error: 'Favorite not found' };
@@ -125,14 +127,12 @@ async function getStarredEntryForLookup(db, listId, lookup) {
   if (!lookup?.itemId && !lookup?.canonicalKey) return null;
 
   if (lookup.itemId) {
-    const item = await getItemById(db, lookup.itemId);
-    if (!item) return null;
     return db.prepare(
       `SELECT le.*, i.canonical_key
        FROM list_entries le
        JOIN items i ON i.id = le.item_id
        WHERE le.list_id = ? AND le.item_id = ?`
-    ).bind(listId, item.id).first();
+    ).bind(listId, lookup.itemId).first();
   }
 
   return db.prepare(
