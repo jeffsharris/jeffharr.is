@@ -12,9 +12,10 @@ function createReadLaterStores(env, { requireAssets = false } = {}) {
   if (requireAssets && !assetStore) return null;
 
   const stores = { readLaterStore, assetStore };
-  // The joined lookup is valid only when both stores use the same D1 database.
+  // Joined lookups are valid only when both stores use the same D1 database.
   if (requireAssets && !providedItems && !providedAssets) {
     stores.getCoverBytesForEntry = assetStore.getCoverBytesForEntry;
+    stores.getReaderForEntry = assetStore.getReaderForEntry;
   }
   return stores;
 }

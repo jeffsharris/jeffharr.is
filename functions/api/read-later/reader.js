@@ -92,7 +92,7 @@ export async function onRequest(context) {
   return handleReadLaterReader({ request, env, ...stores, log });
 }
 
-async function handleReadLaterReader({ request, env, readLaterStore, assetStore, log }) {
+async function handleReadLaterReader({ request, env, readLaterStore, assetStore, getReaderForEntry, log }) {
   const url = new URL(request.url);
   const id = (url.searchParams.get('id') || '').trim();
   const forceRefresh = url.searchParams.get('refresh') === '1';
@@ -106,7 +106,16 @@ async function handleReadLaterReader({ request, env, readLaterStore, assetStore,
   }
 
   try {
-    const item = await readLaterStore.getItem(id);
+    let item;
+    let cachedReader = null;
+    if (request.method === 'GET' && !forceRefresh && getReaderForEntry) {
+      const entry = await getReaderForEntry(id);
+      item = entry?.item;
+      cachedReader = entry?.reader;
+    } else {
+      item = await readLaterStore.getItem(id);
+      if (item && !forceRefresh) cachedReader = await assetStore.getReader(getReadLaterAssetItemId(item));
+    }
     if (!item) {
       log('warn', 'reader_item_missing', {
         stage: 'lookup',
@@ -118,7 +127,6 @@ async function handleReadLaterReader({ request, env, readLaterStore, assetStore,
       );
     }
 
-    const cachedReader = !forceRefresh ? await assetStore.getReader(getReadLaterAssetItemId(item)) : null;
     const cachedValid = shouldCacheReader(cachedReader);
     const savedPdf = !cachedValid && await assetStore.getOriginalPdf?.(getReadLaterAssetItemId(item));
     if (!cachedValid && (isLikelyPdfUrl(item.url) || savedPdf)) {

@@ -12,6 +12,7 @@ import {
   putJsonAsset
 } from '../content-library/assets.js';
 import { getNowIso, safeJsonParse } from '../content-library/ids.js';
+import { normalizeTitle } from '../content-library/read-later-store.js';
 import { parseHTML } from 'linkedom';
 import { countWords } from './reader-utils.js';
 
@@ -30,6 +31,28 @@ function createD1ReadLaterAssetStore({ db, bucket }) {
   return {
     async getReader(itemId) {
       return getReaderAsset({ db, bucket, itemId });
+    },
+
+    async getReaderForEntry(entryId) {
+      // Keep the entry on a cache miss. Asset IDs can be null, so join by rowid.
+      const row = await db.prepare(
+        `SELECT le.id AS entry_id, i.id AS item_id, i.title, i.canonical_url, i.source_url,
+                reader.id, reader.updated_at, reader.r2_key
+         FROM list_entries le
+         JOIN items i ON i.id = le.item_id
+         LEFT JOIN assets reader ON reader.rowid = (
+           SELECT a.rowid FROM assets a
+           WHERE a.item_id = COALESCE(NULLIF(i.id, ''), le.id) AND a.role = 'reader_html'
+           ORDER BY a.updated_at DESC LIMIT 1
+         )
+         WHERE le.id = ? AND le.list_id = ?`
+      ).bind(entryId, READ_LATER_LIST_ID).first();
+      if (!row) return null;
+      const url = row.canonical_url || row.source_url || '';
+      return {
+        item: { id: row.entry_id, itemId: row.item_id, url, title: row.title || normalizeTitle('', url) },
+        reader: await readStoredReader(bucket, row)
+      };
     },
 
     async saveReader(itemId, reader) {
@@ -106,6 +129,10 @@ function getReadLaterAssetItemId(itemOrId) {
 async function getReaderAsset({ db, bucket, itemId }) {
   if (!db || !bucket || !itemId) return null;
   const asset = await getAssetByRole(db, itemId, 'reader_html');
+  return readStoredReader(bucket, asset);
+}
+
+async function readStoredReader(bucket, asset) {
   if (!asset?.r2_key) return null;
   const reader = await getJsonAsset({ bucket, asset });
   if (!reader?.contentHtml) return reader;
