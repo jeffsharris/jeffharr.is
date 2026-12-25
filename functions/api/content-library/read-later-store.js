@@ -41,8 +41,8 @@ function createReadLaterItemStore(db) {
 }
 
 async function getReadLaterItem(db, entryId) {
-  const row = await getReadLaterRow(db, entryId);
-  return row ? readLaterRowToItem(db, row) : null;
+  const row = await getReadLaterRow(db, entryId, { includeCover: true });
+  return row ? readLaterRowToItem(null, row) : null;
 }
 
 async function saveReadLaterItem(db, payload, { allowDuplicateChanges = true } = {}) {
@@ -433,7 +433,12 @@ async function getReadLaterEntryForItem(db, itemId) {
   ).bind(READ_LATER_LIST_ID, itemId).first();
 }
 
-async function getReadLaterRow(db, entryId) {
+async function getReadLaterRow(db, entryId, { includeCover = false } = {}) {
+  // State updates use partial rows and don't need to look up a cover.
+  const coverColumn = includeCover ? `,
+      (SELECT MAX(a.updated_at)
+       FROM assets a
+       WHERE a.item_id = i.id AND i.id <> '' AND a.role = 'generated_cover') AS cover_updated_at` : '';
   return db.prepare(
     `SELECT
       le.id AS entry_id,
@@ -463,7 +468,7 @@ async function getReadLaterRow(db, entryId) {
       rs.progress_json,
       rs.kindle_json,
       rs.cover_sync_json,
-      rs.push_channels_json
+      rs.push_channels_json${coverColumn}
      FROM list_entries le
      JOIN items i ON i.id = le.item_id
      LEFT JOIN assets original_document ON original_document.id = i.primary_asset_id
