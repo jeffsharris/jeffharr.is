@@ -13,6 +13,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            tools/dharma-feed
+            dharma/brensilver
 
       - uses: actions/setup-python@v5
         with:
