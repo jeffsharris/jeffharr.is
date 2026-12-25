@@ -1,4 +1,5 @@
 import {
+  READ_LATER_LIST_ID,
   getAssetByRole,
   getContentAssets,
   getContentDb,
@@ -68,6 +69,23 @@ function createD1ReadLaterAssetStore({ db, bucket }) {
 
     async getCoverBytes(itemId) {
       return getCoverBytesAsset({ db, bucket, itemId });
+    },
+
+    async getCoverBytesForEntry(entryId) {
+      // Match getReadLaterAssetItemId's fallback for legacy empty item IDs.
+      const asset = await db.prepare(
+        `SELECT r2_key, mime_type
+         FROM assets
+         WHERE item_id = (
+           SELECT COALESCE(NULLIF(i.id, ''), le.id)
+           FROM list_entries le
+           JOIN items i ON i.id = le.item_id
+           WHERE le.id = ? AND le.list_id = ?
+         ) AND role = 'generated_cover'
+         ORDER BY updated_at DESC
+         LIMIT 1`
+      ).bind(entryId, READ_LATER_LIST_ID).first();
+      return getBinaryAsset({ bucket, asset });
     },
 
     async saveCover(itemId, cover) {

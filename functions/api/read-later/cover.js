@@ -10,8 +10,6 @@ export async function onRequest(context) {
   if (!stores) {
     return new Response(null, { status: 404, headers: { 'Cache-Control': 'no-store' } });
   }
-  const { readLaterStore, assetStore } = stores;
-
   const url = new URL(request.url);
   const id = (url.searchParams.get('id') || '').trim();
 
@@ -20,8 +18,9 @@ export async function onRequest(context) {
   }
 
   try {
-    const item = await readLaterStore.getItem(id);
-    const cover = item ? await assetStore.getCoverBytes(getReadLaterAssetItemId(item)) : null;
+    const cover = stores.getCoverBytesForEntry
+      ? await stores.getCoverBytesForEntry(id)
+      : await loadCoverFromStores(stores, id);
     if (cover?.bytes) {
       return new Response(cover.bytes, {
         status: 200,
@@ -37,4 +36,9 @@ export async function onRequest(context) {
     console.error('Read later cover error:', error);
     return new Response(null, { status: 404, headers: { 'Cache-Control': CACHE_MISS } });
   }
+}
+
+async function loadCoverFromStores({ readLaterStore, assetStore }, id) {
+  const item = await readLaterStore.getItem(id);
+  return item ? assetStore.getCoverBytes(getReadLaterAssetItemId(item)) : null;
 }
