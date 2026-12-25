@@ -1,5 +1,4 @@
 import { upsertShareResolvedItem } from './resolve.js';
-import { getAssetByRole, parseRowJson } from './db.js';
 import { createStableId, getNowIso, hashText, safeJsonParse } from './ids.js';
 
 async function saveShareItemToContentLibrary({ db, item, sourceUrl, requestUrl }) {
@@ -61,10 +60,8 @@ async function saveShareItemToContentLibrary({ db, item, sourceUrl, requestUrl }
 }
 
 async function loadShareItem(db, shareSlug) {
-  const page = await loadSharePage(db, shareSlug);
+  const page = await loadSharePage(db, shareSlug, { includeMedia: true });
   if (!page) return null;
-  const imageAsset = await getAssetByRole(db, page.item_id, 'thumbnail');
-  const audioAsset = await getAssetByRole(db, page.item_id, 'audio');
   const extra = safeJsonParse(page.item_extra_json, {}) || {};
   const shareExtra = safeJsonParse(page.share_extra_json, {}) || {};
   return {
@@ -76,7 +73,7 @@ async function loadShareItem(db, shareSlug) {
     identityHash: shareExtra.identityHash || '',
     title: page.title,
     description: page.summary || '',
-    imageUrl: imageAsset?.url || '',
+    imageUrl: page.thumbnail_url || '',
     author: page.creator || '',
     publisher: page.publisher || '',
     createdAt: page.created_at,
@@ -85,10 +82,10 @@ async function loadShareItem(db, shareSlug) {
     platforms: extra.platforms || {},
     media: {
       ...(extra.media || {}),
-      ...(audioAsset?.url ? {
-        audioUrl: audioAsset.url,
-        audioType: audioAsset.mime_type,
-        durationSeconds: audioAsset.duration_seconds
+      ...(page.audio_url ? {
+        audioUrl: page.audio_url,
+        audioType: page.audio_type,
+        durationSeconds: page.audio_duration
       } : {})
     },
     podcast: extra.podcast || null,
@@ -97,7 +94,21 @@ async function loadShareItem(db, shareSlug) {
   };
 }
 
-async function loadSharePage(db, shareSlug) {
+async function loadSharePage(db, shareSlug, { includeMedia = false } = {}) {
+  const mediaColumns = includeMedia ? `,
+      (SELECT a.url FROM assets a
+       WHERE a.item_id = sd.item_id AND sd.item_id <> '' AND a.role = 'thumbnail'
+       ORDER BY a.updated_at DESC LIMIT 1) AS thumbnail_url,
+      audio.url AS audio_url,
+      audio.mime_type AS audio_type,
+      audio.duration_seconds AS audio_duration` : '';
+  // Use one audio row for all three fields. The asset's text ID can be null.
+  const mediaJoin = includeMedia ? `
+     LEFT JOIN assets audio ON audio.rowid = (
+       SELECT a.rowid FROM assets a
+       WHERE a.item_id = sd.item_id AND sd.item_id <> '' AND a.role = 'audio'
+       ORDER BY a.updated_at DESC LIMIT 1
+     )` : '';
   return db.prepare(
     `SELECT
       sd.item_id,
@@ -116,9 +127,9 @@ async function loadSharePage(db, shareSlug) {
       i.summary,
       i.creator,
       i.publisher,
-      i.extra_json AS item_extra_json
+      i.extra_json AS item_extra_json${mediaColumns}
      FROM share_details sd
-     JOIN items i ON i.id = sd.item_id
+     JOIN items i ON i.id = sd.item_id${mediaJoin}
      WHERE sd.share_slug = ?`
   ).bind(shareSlug).first();
 }
