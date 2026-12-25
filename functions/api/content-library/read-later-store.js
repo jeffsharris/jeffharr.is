@@ -308,7 +308,8 @@ async function saveReadLaterRuntimeItem(db, item) {
     )
   ]);
 
-  await updateReadLaterCompatibilityState(db, item.id, {
+  // A runtime snapshot supplies every field and the caller only needs a boolean.
+  await upsertReadState(db, item.id, {
     readAt,
     progress: item.progress || null,
     kindle: item.kindle || null,
