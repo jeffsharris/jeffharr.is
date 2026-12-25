@@ -14,6 +14,7 @@ import {
 } from '../dharma/ref.js';
 
 const STARRED_SLUG = 'starred';
+const FAVORITE_LOOKUP_BATCH_SIZE = 64;
 
 async function listFavoriteStates({ db, refs = [], env }) {
   const list = await getListBySlug(db, STARRED_SLUG);
@@ -24,14 +25,43 @@ async function listFavoriteStates({ db, refs = [], env }) {
     ? await loadStarredDharmaRefs(db, dharmaRefs.map((ref) => ref.ref.corpus))
     : null;
 
-  return Promise.all(refs.map(async (ref) => {
-    if (isDharmaTalkStateRef(ref)) {
-      return serializeDharmaFavoriteState(ref, starredDharmaRefs);
-    }
-    const lookup = await resolveContentLookup({ db, payload: ref, env });
-    const entry = await getStarredEntryForLookup(db, list.id, lookup);
-    return serializeFavoriteState(ref, lookup, entry);
+  const lookups = await Promise.all(refs.map((ref) => {
+    if (isDharmaTalkStateRef(ref)) return null;
+    // The bulk query resolves item IDs and membership together.
+    if (ref?.itemId) return { itemId: String(ref.itemId).trim() };
+    return resolveContentLookup({ db, payload: ref, env });
   }));
+
+  const byId = await loadFavoriteRows(db, list.id, lookups, 'itemId');
+  const byKey = await loadFavoriteRows(db, list.id, lookups, 'canonicalKey');
+  return lookups.map((lookup, index) => {
+    const ref = refs[index];
+    if (!lookup) return serializeDharmaFavoriteState(ref, starredDharmaRefs);
+    const row = lookup.itemId ? byId.get(lookup.itemId) : byKey.get(lookup.canonicalKey);
+    return serializeFavoriteState(ref, lookup, row);
+  });
+}
+
+async function loadFavoriteRows(db, listId, lookups, field) {
+  const keys = [...new Set(lookups.map((lookup) => lookup?.[field]).filter(Boolean))];
+  const byId = field === 'itemId';
+  const matches = new Map();
+  for (let offset = 0; offset < keys.length; offset += FAVORITE_LOOKUP_BATCH_SIZE) {
+    const batch = keys.slice(offset, offset + FAVORITE_LOOKUP_BATCH_SIZE);
+    const placeholders = batch.map(() => '?').join(', ');
+    // Preserve the canonical key for an unstarred item ID. Only the joined
+    // list entry can supply an item ID for a canonical-key request.
+    const { results } = await db.prepare(
+      `SELECT i.id AS lookup_id, i.canonical_key, le.id, le.item_id, le.added_at, le.updated_at
+       FROM items i
+       LEFT JOIN list_entries le ON le.item_id = i.id AND le.list_id = ?
+       WHERE ${byId ? 'i.id' : 'i.canonical_key'} IN (${placeholders})`
+    ).bind(listId, ...batch).all();
+    for (const row of results) {
+      matches.set(byId ? row.lookup_id : row.canonical_key, row);
+    }
+  }
+  return matches;
 }
 
 async function addFavorite({ db, payload, env, requestUrl }) {
@@ -113,15 +143,16 @@ async function getStarredEntryForLookup(db, listId, lookup) {
   ).bind(listId, lookup.canonicalKey).first();
 }
 
-function serializeFavoriteState(ref, lookup, entry) {
+function serializeFavoriteState(ref, lookup, row) {
+  const canonicalKey = row?.canonical_key || lookup.canonicalKey || null;
   return {
-    key: ref?.key || lookup?.canonicalKey || lookup?.itemId || '',
-    itemId: entry?.item_id || lookup?.itemId || null,
-    canonicalKey: entry?.canonical_key || lookup?.canonicalKey || null,
-    favorited: Boolean(entry),
-    entryId: entry?.id || null,
-    addedAt: entry?.added_at || null,
-    updatedAt: entry?.updated_at || null
+    key: ref?.key || canonicalKey || lookup.itemId || '',
+    itemId: row?.item_id || lookup.itemId || null,
+    canonicalKey,
+    favorited: row?.item_id != null,
+    entryId: row?.id || null,
+    addedAt: row?.added_at || null,
+    updatedAt: row?.updated_at || null
   };
 }
 
