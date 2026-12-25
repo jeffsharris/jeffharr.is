@@ -781,19 +781,47 @@ def build_whisper_prompt(talk: Talk, glossary: dict[str, Any]) -> str:
     )
 
 
+def _prepared_chunks_intact(
+    talk: Talk, paths: CorpusPaths, chunks: list[dict[str, Any]]
+) -> bool:
+    try:
+        path = paths.chunk_manifest(talk)
+        written = path.stat().st_mtime_ns
+        manifest = load_json(path)
+        if not isinstance(manifest, dict) or manifest.get("talk_id") != talk.id:
+            return False
+        if manifest.get("chunks") != chunks or paths.audio(talk).stat().st_mtime_ns > written:
+            return False
+        for chunk in chunks:
+            info = (path.parent / chunk["file"]).stat()
+            if info.st_mtime_ns > written or info.st_size != chunk["size"]:
+                return False
+            if not 0 < info.st_size <= MAX_UPLOAD_BYTES:
+                return False
+        return True
+    except (OSError, ValueError):
+        return False
+
+
 def transcribe_chunks(
     talk: Talk,
     paths: CorpusPaths,
     api_key: str,
     glossary: dict[str, Any],
     force: bool = False,
+    *,
+    prepared_chunks: list[dict[str, Any]] | None = None,
 ) -> list[dict[str, Any]]:
     raw_path = paths.raw_transcript(talk)
     segments_path = paths.segments(talk)
     if raw_path.exists() and segments_path.exists() and not force:
         return read_jsonl(segments_path)
 
-    chunks = make_chunks(talk, paths, force=force)
+    # A forced pipeline run already encoded this set before marking the talk chunked.
+    if force and prepared_chunks and _prepared_chunks_intact(talk, paths, prepared_chunks):
+        chunks = prepared_chunks
+    else:
+        chunks = make_chunks(talk, paths, force=force)
     prompt = build_whisper_prompt(talk, glossary)
     raw_chunks: list[dict[str, Any]] = []
     merged_segments: list[dict[str, Any]] = []
@@ -2158,7 +2186,7 @@ def process_talk(
     state.mark(talk, status="downloaded", audio=str(paths.audio(talk)))
 
     print(f"chunk {talk.id}")
-    make_chunks(talk, paths, force=force)
+    chunks = make_chunks(talk, paths, force=force)
     state.mark(talk, status="chunked", chunks=str(paths.chunk_manifest(talk)))
 
     if prepare_only:
@@ -2166,7 +2194,7 @@ def process_talk(
         return
 
     print(f"transcribe {talk.id}")
-    transcribe_chunks(talk, paths, api_key, glossary, force=force)
+    transcribe_chunks(talk, paths, api_key, glossary, force=force, prepared_chunks=chunks)
     state.mark(talk, status="transcribed", segments=str(paths.segments(talk)))
 
     if skip_correct:
@@ -2219,11 +2247,11 @@ def process_enriched_talk(
     state.mark(talk, status="downloaded", audio=str(paths.audio(talk)))
 
     print(f"chunk {talk.id}")
-    make_chunks(talk, paths, force=force)
+    chunks = make_chunks(talk, paths, force=force)
     state.mark(talk, status="chunked", chunks=str(paths.chunk_manifest(talk)))
 
     print(f"transcribe {talk.id}")
-    transcribe_chunks(talk, paths, api_key, glossary, force=force)
+    transcribe_chunks(talk, paths, api_key, glossary, force=force, prepared_chunks=chunks)
     state.mark(talk, status="transcribed", segments=str(paths.segments(talk)))
 
     print(f"correct {talk.id}")
