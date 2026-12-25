@@ -77,6 +77,12 @@ async function ensureSystemLists(db) {
   ]);
 }
 
+function returnedUpsertRow(result) {
+  // Extra changes can include trigger writes that RETURNING does not reflect.
+  if (result?.meta?.changes !== 1 || result.results?.length !== 1) return null;
+  return result.results[0];
+}
+
 async function upsertItem(db, item) {
   const now = getNowIso();
   const id = item.id || await createStableId('itm', item.canonicalKey);
@@ -84,7 +90,7 @@ async function upsertItem(db, item) {
   const updatedAt = item.updatedAt || now;
   const title = normalizeTitle(item.title, item.canonicalUrl || item.sourceUrl || item.canonicalKey);
 
-  await db.prepare(
+  const result = await db.prepare(
     `INSERT INTO items (
       id, kind, canonical_key, canonical_url, source_url, title, subtitle, summary,
       creator, publisher, published_at, language, thumbnail_asset_id, primary_asset_id,
@@ -105,7 +111,8 @@ async function upsertItem(db, item) {
       primary_asset_id = COALESCE(excluded.primary_asset_id, items.primary_asset_id),
       extra_json = excluded.extra_json,
       updated_at = excluded.updated_at,
-      resolved_at = COALESCE(excluded.resolved_at, items.resolved_at)`
+      resolved_at = COALESCE(excluded.resolved_at, items.resolved_at)
+    RETURNING *`
   ).bind(
     id,
     item.kind,
@@ -127,7 +134,8 @@ async function upsertItem(db, item) {
     item.resolvedAt || now
   ).run();
 
-  return getItemByCanonicalKey(db, item.canonicalKey);
+  if (!item.canonicalKey) return null;
+  return returnedUpsertRow(result) ?? getItemByCanonicalKey(db, item.canonicalKey);
 }
 
 async function getItemByCanonicalKey(db, canonicalKey) {
@@ -154,7 +162,7 @@ async function upsertAsset(db, asset) {
   const createdAt = asset.createdAt || now;
   const updatedAt = asset.updatedAt || now;
 
-  await db.prepare(
+  const result = await db.prepare(
     `INSERT INTO assets (
       id, item_id, role, kind, url, r2_key, mime_type, width, height,
       duration_seconds, byte_size, alt_text, content_sha256, extra_json,
@@ -173,7 +181,8 @@ async function upsertAsset(db, asset) {
       alt_text = COALESCE(excluded.alt_text, assets.alt_text),
       content_sha256 = COALESCE(excluded.content_sha256, assets.content_sha256),
       extra_json = excluded.extra_json,
-      updated_at = excluded.updated_at`
+      updated_at = excluded.updated_at
+    RETURNING *`
   ).bind(
     id,
     asset.itemId,
@@ -193,7 +202,7 @@ async function upsertAsset(db, asset) {
     updatedAt
   ).run();
 
-  return getAssetById(db, id);
+  return returnedUpsertRow(result) ?? getAssetById(db, id);
 }
 
 async function getAssetById(db, id) {
@@ -224,7 +233,7 @@ async function upsertListEntry(db, {
   const entryAddedAt = addedAt || now;
   const entryUpdatedAt = updatedAt || now;
 
-  await db.prepare(
+  const result = await db.prepare(
     `INSERT INTO list_entries (
       id, list_id, item_id, status, position, note, added_at, updated_at, extra_json
     ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
@@ -234,7 +243,8 @@ async function upsertListEntry(db, {
       note = COALESCE(excluded.note, list_entries.note),
       added_at = excluded.added_at,
       updated_at = excluded.updated_at,
-      extra_json = excluded.extra_json`
+      extra_json = excluded.extra_json
+    RETURNING *`
   ).bind(
     entryId,
     listId,
@@ -247,7 +257,7 @@ async function upsertListEntry(db, {
     stringifyJson(extra)
   ).run();
 
-  return getListEntry(db, listId, itemId);
+  return returnedUpsertRow(result) ?? getListEntry(db, listId, itemId);
 }
 
 async function getListEntry(db, listId, itemId) {
