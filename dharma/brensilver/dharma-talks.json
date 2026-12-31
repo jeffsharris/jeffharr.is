@@ -1,5 +1,107 @@
 [
   {
+    "id": "audiodharma:26990",
+    "source": "AudioDharma",
+    "source_id": "26990",
+    "title": "Working with Doubt",
+    "speaker": "Matthew Brensilver",
+    "published_at": "2026-12-30T12:00:00+00:00",
+    "link": "https://www.audiodharma.org/talks/26990",
+    "audio_url": "https://audiodharma.us-east-1.linodeobjects.com/talks/26990/20261230-matthew_brensilver-imc-working_with_doubt.mp3",
+    "audio_type": "audio/mpeg",
+    "audio_length": null,
+    "duration": "16:20",
+    "description": "AudioDharma talk by Matthew Brensilver.",
+    "image_url": "https://jeffharr.is/dharma/brensilver/artwork/matthew-brensilver-podcast-cover.jpg",
+    "canonical_url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26990/",
+    "podcast_description": "What if doubt is not a failure of practice, but the very tension that can open it? The talk distinguishes a fertile, onward-leading doubt from the kind that spirals into debate, self-judgment, and the hunger for certainty, then points toward staying still, renouncing the urge to explain, and meeting uncertainty with equanimity. Along the way, it uses images of muddy water, a sensory deprivation tank, and a hinge that lets the door swing open to show how trust can arise without forcing belief.",
+    "short_summary": "A Dharma talk on distinguishing fertile doubt from hindrance, and learning to rest in not knowing until trust can arise.",
+    "episode_image_url": "https://jeffharr.is/dharma/brensilver/artwork/audiodharma-26990.jpg",
+    "chapters_url": "https://jeffharr.is/dharma/brensilver/chapters/audiodharma-26990.json",
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "The question of doubt",
+        "description": "The talk begins with the question of how to work with doubt and whether it can serve practice rather than block it.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26990/?t=0",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 88.0,
+        "title": "Doubt that leads forward",
+        "description": "A certain kind of doubt is praised as the beginning of the path, unsettling inherited frameworks and propelling sincere seeking.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26990/?t=88",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 174.0,
+        "title": "When doubt becomes debate",
+        "description": "The speaker turns to doubt as hindrance, showing how trying to win an inner argument only deepens fragility and confusion.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26990/?t=174",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 271.0,
+        "title": "Not feeding the story",
+        "description": "Rather than answering doubt with more thought, the invitation is to step out of the debate and stop trying to sell ourselves a version of reality.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26990/?t=271",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 401.0,
+        "title": "Stillness in muddy water",
+        "description": "Using the image of muddy water, the talk points to staying still, becoming awake to the felt experience of doubt, and not rushing to resolve it.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26990/?t=401",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 580.0,
+        "title": "Equanimity with not knowing",
+        "description": "The speaker describes the need to know as a form of fear and invites moment-by-moment tolerance of uncertainty without over-answering.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26990/?t=580",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 668.0,
+        "title": "Different roots of doubt",
+        "description": "Doubt is examined as arising from aversion, greed, mental proliferation, and the wish for a dukkha-free path or perfect consolation.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26990/?t=668",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 803.0,
+        "title": "Faith as a hinge",
+        "description": "A reference to Ajahn Sucitto frames trust as the hinge that lets the door open, leading to surrender, stillness, and insight.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26990/?t=803",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 944.0,
+        "title": "Quiet trust",
+        "description": "The ending distinguishes quiet, non-defensive trust from fundamentalism and suggests that some doubts dissolve through lived familiarity with the path.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26990/?t=944",
+        "img": null,
+        "toc": true
+      }
+    ],
+    "venue": null,
+    "series": null,
+    "tags": [],
+    "transcript": {
+      "status": "pending",
+      "url": null,
+      "text_path": null
+    }
+  },
+  {
     "id": "audiodharma:26898",
     "source": "AudioDharma",
     "source_id": "26898",

@@ -1,5 +1,83 @@
 [
   {
+    "id": "audiodharma:26989",
+    "source": "AudioDharma",
+    "source_id": "26989",
+    "title": "Lightly Guided Meditation",
+    "speaker": "Matthew Brensilver",
+    "published_at": "2026-12-30T12:00:00+00:00",
+    "link": "https://www.audiodharma.org/talks/26989",
+    "audio_url": "https://audiodharma.us-east-1.linodeobjects.com/talks/26989/20261230-matthew_brensilver-imc-lightly_guided_meditation.mp3",
+    "audio_type": "audio/mpeg",
+    "audio_length": null,
+    "duration": "26:42",
+    "description": "AudioDharma talk by Matthew Brensilver.",
+    "image_url": "https://jeffharr.is/dharma/brensilver/artwork/matthew-brensilver-podcast-cover.jpg",
+    "canonical_url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26989/",
+    "podcast_description": "What happens when the mind stops trying to grasp every feeling and simply stays awake with the fullness of this moment? The talk moves from a quiet opening breath practice into reflections on how deeply layered experience is, how awareness can make space rather than solve everything, and how we often miss our own lives through unconsciousness or self-criticism. It ends by suggesting a simple protection: when the heart feels vulnerable, bring love to the mind instead of proliferating around pleasant and unpleasant states.",
+    "short_summary": "A lightly guided meditation on presence, the over-interpretation of feeling, and using love as protection when the heart feels vulnerable.",
+    "episode_image_url": "https://jeffharr.is/dharma/brensilver/artwork/audiodharma-26989.jpg",
+    "chapters_url": "https://jeffharr.is/dharma/brensilver/chapters/audiodharma-26989.json",
+    "chapters": [
+      {
+        "start": 11.56,
+        "title": "Settling With Breath",
+        "description": "The talk begins as a gentle invitation to let the breath remind us of the many breaths of awareness already taken.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26989/?t=12",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 60.24,
+        "title": "This Layered Moment",
+        "description": "The speaker reflects on the moment as almost infinitely layered, shaped by countless causes and conditions, and asks for deep wakefulness rather than full understanding.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26989/?t=60",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 401.54,
+        "title": "Space Inside",
+        "description": "Going inward is presented as creating more space, where awareness does not solve problems but may let them soften.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26989/?t=402",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 521.54,
+        "title": "Missing Our Life",
+        "description": "Presence is linked to sensing the pain of unconsciousness, including the ways self-criticism can also be a form of missing what is here.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26989/?t=522",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 965.54,
+        "title": "Letting Feeling Be Simple",
+        "description": "Pleasant and unpleasant feeling are described as just that, without the extra meaning the mind usually adds.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26989/?t=966",
+        "img": null,
+        "toc": true
+      },
+      {
+        "start": 1263.548,
+        "title": "Love As Protection",
+        "description": "The close of the talk offers love as a direct protection for a vulnerable heart, something to summon through a word, image, or gesture.",
+        "url": "https://jeffharr.is/dharma/brensilver/talks/audiodharma-26989/?t=1264",
+        "img": null,
+        "toc": true
+      }
+    ],
+    "venue": null,
+    "series": null,
+    "tags": [],
+    "transcript": {
+      "status": "pending",
+      "url": null,
+      "text_path": null
+    }
+  },
+  {
     "id": "audiodharma:26897",
     "source": "AudioDharma",
     "source_id": "26897",
